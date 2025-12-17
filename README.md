@@ -38,8 +38,8 @@ Evaluating performance using metrics such as MAE, MSE, and MAPE. The final model
 1. Clone the Repository:
 
 ```
-git clone https://github.com/TuNguyen0276/2025-PGE-Energy-Analytics.git
-cd 2025-PGE-Energy-Analytics
+git clone https://github.com/TuNguyen0276/2025-PG&E-Energy-Analytics.git
+cd 2025-PG&E-Energy-Analytics
 ```
 
 2. Set Up a Virtual Environment (optional but recommended):
